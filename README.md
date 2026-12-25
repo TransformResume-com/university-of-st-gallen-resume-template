@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/university-of-st-gallen-resume-template?ref=github)
 
-![University of St. Gallen Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a2add5-7f25-70aa-8f8f-aeaf5153a3b2/1798212830817.webp)
+![University of St. Gallen Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a2add5-7f25-70aa-8f8f-aeaf5153a3b2/1798220011166.webp)
 
 [Download the sample PDF](university-of-st-gallen-resume-template.pdf)
 
